@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Profiles</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <style>
+    body {
+      background-color: #f2f2f2;
+      padding: 20px;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    #pro {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+      align-items: flex-start;
+    }
+    .student-card {
+      flex: 0 0 280px; /* responsive fixed width */
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(53, 73, 57, 0.921) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;      background: #fff;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .student-card:hover {
+      transform: translateY(-5px);
+    }
+    .student-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+    .student-card .card-body {
+      padding: 15px;
+      box-shadow: #648ac4;
+    }
+    .student-card h5 {
+      margin-bottom: 10px;
+      color: #333;
+    }
+    .student-card p {
+      font-size: 0.9rem;
+      margin: 3px 0;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1 class="text-center mb-4">Student Card</h1>
+    <div id="student" class="gap-4 d-flex flex-wrap justify-content-center align-items-start"></div>
+  </div>
+
+  <script src="./stfecth.js"></script>
+</body>
+</html>
